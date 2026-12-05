@@ -1,0 +1,1 @@
+{"description":"Trend bot for BTC Ledger: Trade 14 Assets, Keep the Most BTC","license":"MIT","main":"main.ts","name":"btc-ledger-bot-v2","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
